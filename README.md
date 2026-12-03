@@ -1,5 +1,5 @@
 # dsh-msapi
-
+[![Listed on dsh-plugin.org](https://dsh-plugin.org/badges/listed.svg)](https://dsh-plugin.org/plugins/freewind72/dsh-msapi)
 把 [Msapi](https://msapi.bmwy72.top) 的音乐播放器嵌进 DeepSeek Harness。
 在 **设置 → 音乐播放器** 里填两个字段 —— 服务地址和接口密钥 —— 播放器就挂在当前窗口上。
 不用开额外的浏览器标签页，不用切窗口，也没有单独一个播放器要照看。
